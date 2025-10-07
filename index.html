@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tienda Trendix</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8fafc;
+      text-align: center;
+    }
+    h1 {
+      margin-top: 40px;
+      font-size: 2.5rem;
+      color: #0f172a;
+    }
+    p {
+      margin-top: 15px;
+      color: #475569;
+      font-size: 1.2rem;
+    }
+    img {
+      margin-top: 20px;
+    }
+    /* Buscador */
+    .buscador {
+      margin-top: 40px;
+    }
+    /* Galería */
+    .galeria {
+      margin: 50px auto;
+      max-width: 1000px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 0 20px;
+    }
+    .galeria img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Título principal -->
+  <h1>tienda Trendix</h1>
+
+  <!-- Texto introductorio -->
+  <p>Trendix es tu espacio para encontrar estilo, calidad y tendencias únicas.</p>
+
+  <!-- Logo debajo del título -->
+  <img src="logo.png" alt="Logo Trendix" style="height:140px;">
+
+  <!-- Buscador de Google -->
+  <div class="buscador">
+    <h2>Buscar en Google</h2>
+    <form action="https://www.google.com/search" method="get" target="_blank">
+      <input type="text" name="q" placeholder="Escribe aquí..." 
+             style="padding:10px; width:60%; max-width:400px; border-radius:8px; border:1px solid #ccc;">
+      <button type="submit" style="padding:10px 20px; border:none; border-radius:8px; background:#0ea5a4; color:white; font-weight:bold;">
+        Buscar
+      </button>
+    </form>
+  </div>
+
+  <!-- Galería de imágenes fijas -->
+  <div class="galeria">
+    <img src="reloj.photo" alt="reloj" style="height:140px;">alt="Bolso Trendix">
+    <img src="https://cdn.pixabay.com/photo/2016/11/29/03/50/adult-1867485_1280.jpg" alt="Ropa Trendix">
+    <img src="https://cdn.pixabay.com/photo/2016/03/27/19/55/sneakers-1282345_1280.jpg" alt="Zapatillas Trendix">
+    <img src="https://cdn.pixabay.com/photo/2015/01/08/18/30/earrings-593340_1280.jpg" alt="Accesorios Trendix">
+    <img src="https://cdn.pixabay.com/photo/2017/08/06/00/36/wristwatch-2582715_1280.jpg" alt="Relojes Trendix">
+    <img src="https://cdn.pixabay.com/photo/2017/08/06/10/45/store-2596140_1280.jpg" alt="Interior de tienda Trendix">
+    <img src="https://cdn.pixabay.com/photo/2016/11/29/03/52/adult-1867489_1280.jpg" alt="Moda Trendix">
+    <img src="https://cdn.pixabay.com/photo/2014/08/26/21/48/shopping-428236_1280.jpg" alt="Compras Trendix">
+    <img src="https://cdn.pixabay.com/photo/2017/08/06/10/46/store-2596142_1280.jpg" alt="Exhibición Trendix">
+  </div>
+
+</body>
+</html>
